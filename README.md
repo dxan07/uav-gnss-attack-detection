@@ -1,9 +1,9 @@
-__# UAV GNSS Attack Detection with Deep Learning
+# UAV GNSS Attack Detection with Deep Learning
 
 > Detecting GPS spoofing and jamming attacks on UAVs from flight telemetry using recurrent neural networks and autoencoders.
 
 **Course:** Deep Learning in Cybersecurity (DLC), Astana IT University, School of Cybersecurity, 2026–2027
-**Team:** Dauletkhan Amangaliev (CS-2409) · _Teammate name (group)_
+**Team:** Dauletkhan Amangaliev ([@dxan07](https://github.com/dxan07)) · Zhumakhan Berdibekuly ([@megaknight777](https://github.com/megaknight777))
 **Status:** 🚧 Work in progress: project proposal stage
 
 ---
@@ -153,8 +153,8 @@ _To be added. No results are reported before experiments are complete._
 
 | Member | Main responsibilities |
 |---|---|
-| Dauletkhan Amangaliev | _TBD_ |
-| Zhumakhan Berdibekuly | _TBD_ |
+| Dauletkhan Amangaliev ([@dxan07](https://github.com/dxan07)) | _TBD_ |
+| Zhumakhan Berdibekuly ([@megaknight777](https://github.com/megaknight777)) | _TBD_ |
 
 Individual contributions are tracked through commit history and a contribution statement in the final report.
 
@@ -172,3 +172,10 @@ Individual contributions are tracked through commit history and a contribution s
 3. I. Goodfellow, Y. Bengio, A. Courville. *Deep Learning.* MIT Press, 2016.
 
 _The full related-work matrix will be maintained in `reports/`._
+
+## 13. License
+
+The source code in this repository is released under the [MIT License](LICENSE).
+© 2026 Dauletkhan Amangaliev, Zhumakhan Berdibekuly.
+
+The license applies only to the code and documentation written by the team. The datasets used in this project are **not** included in the repository and are distributed under the terms set by their original authors. See [`data/README.md`](data/README.md) for sources and citations.
