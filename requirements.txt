@@ -1,0 +1,10 @@
+# Install PyTorch first, matching your CUDA version: https://pytorch.org/get-started/locally/
+torch>=2.2
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+pyulog>=1.0
+jupyter>=1.0
+tqdm>=4.66
+pyyaml>=6.0

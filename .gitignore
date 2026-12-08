@@ -1,0 +1,39 @@
+# Data (never commit raw or processed datasets)
+data/raw/*
+data/processed/*
+*.ulg
+*.bin
+*.tlog
+*.zip
+
+# Models and experiment outputs
+*.pt
+*.pth
+*.ckpt
+runs/
+mlruns/
+wandb/
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Secrets
+.env
+!data/raw/.gitkeep
+!data/processed/.gitkeep
