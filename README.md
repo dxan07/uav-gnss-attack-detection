@@ -1,4 +1,4 @@
-# UAV GNSS Attack Detection with Deep Learning
+__# UAV GNSS Attack Detection with Deep Learning
 
 > Detecting GPS spoofing and jamming attacks on UAVs from flight telemetry using recurrent neural networks and autoencoders.
 
@@ -154,7 +154,7 @@ _To be added. No results are reported before experiments are complete._
 | Member | Main responsibilities |
 |---|---|
 | Dauletkhan Amangaliev | _TBD_ |
-| _Teammate_ | _TBD_ |
+| Zhumakhan Berdibekuly | _TBD_ |
 
 Individual contributions are tracked through commit history and a contribution statement in the final report.
 
